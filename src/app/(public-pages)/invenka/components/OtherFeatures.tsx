@@ -49,8 +49,8 @@ const OtherFeatures = () => {
                                 <div
                                     className={
                                         index % 2 === 1
-                                            ? 'lg:order-2 px-10 lg:px-16'
-                                            : 'px-10 lg:px-16'
+                                            ? 'lg:order-2 px-10 lg:px-0'
+                                            : 'px-10 lg:px-0'
                                     }
                                 >
                                     <h3 className="text-3xl md:text-4xl">

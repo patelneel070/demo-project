@@ -94,7 +94,7 @@ const SolutionsLanding = () => {
                                     width={2300}
                                     height={900}
                                     priority
-                                    className="h-auto w-full object-contain"
+                                    className="h-auto w-full object-contain rounded-[40px]"
                                     sizes="(max-width: 1023px) 100vw, 55vw"
                                 />
                             </motion.div>
@@ -136,7 +136,7 @@ const SolutionsLanding = () => {
                                             <motion.article
                                                 whileHover={{ y: -4 }}
                                                 transition={{ duration: 0.16 }}
-                                                className="group relative flex h-full w-full flex-col items-center justify-between gap-7 rounded-xl bg-white px-6 pb-9 pt-6 text-center shadow-sm transition-shadow duration-200 hover:shadow-md sm:px-7"
+                                                className="group relative flex h-full w-full flex-col items-center justify-between gap-7 rounded-2xl bg-white px-6 pb-9 pt-6 text-center shadow-sm transition-shadow duration-200 hover:shadow-md sm:px-7"
                                             >
                                                 {/* Top-right accent bar */}
                                                 <span

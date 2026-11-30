@@ -148,76 +148,87 @@ const MobileAppLanding = () => {
                             {/* ===================== FEATURE TABS ===================== */}
 
                             <div className="mx-auto mt-12 max-w-7xl sm:mt-14 lg:mt-16">
-                                <div className="grid gap-8 md:grid-cols-[220px_minmax(0,1fr)] lg:grid-cols-[250px_minmax(0,1fr)] lg:gap-10">
+                                    <div className="grid gap-0 lg:grid-cols-[250px_minmax(0,1fr)]">
 
-                                    {/* ===================== LEFT NAV ===================== */}
+                                        {/* ===================== LEFT NAV ===================== */}
 
-                                    <div className="flex flex-col gap-2">
-                                        {mobileFeatureTabs.map((tab) => {
-                                            const isActive = 
-                                                activeFeatureTab === tab.id
+                                        <div className="flex overflow-x-auto border border-gray-200 bg-white lg:flex-col lg:overflow-visible">
+                                            {mobileFeatureTabs.map((tab) => {
+                                                const isActive = activeFeatureTab === tab.id
 
-                                            return (
-                                                <button
-                                                    key={tab.id}
-                                                    type="button"
-                                                    onClick={() =>
-                                                        setActiveFeatureTab(tab.id)
-                                                    }
-                                                    className={`w-full rounded-xl px-6 py-4 text-left text-sm font-semibold ${
-                                                        isActive
-                                                            ? 'bg-primary text-white'
-                                                            : 'bg-gray-50 text-gray-600'
-                                                    }`}
-                                                >
-                                                    {tab.label}
-                                                </button>
-                                            )
-                                        })}
-                                    </div>
+                                                return (
+                                                    <button
+                                                        key={tab.id}
+                                                        type="button"
+                                                        onClick={() => setActiveFeatureTab(tab.id)}
+                                                        className={`relative flex min-w-[220px] items-center border-b border-gray-200 px-5 py-6 text-left text-sm transition-colors duration-200 last:border-b-0 sm:px-6 lg:min-w-0 ${
+                                                            isActive
+                                                                ? 'bg-white text-gray-900'
+                                                                : 'bg-white text-gray-600 hover:bg-gray-50'
+                                                        }`}
+                                                    >
+                                                        {/* Active vertical line */}
+                                                        {isActive && (
+                                                            <span className="absolute left-0 top-0 h-full w-[2px] bg-primary" />
+                                                        )}
 
-                                    {/* ===================== RIGHT CONTENT ===================== */}
+                                                        <span className="leading-6">
+                                                            {tab.label}
+                                                        </span>
+                                                    </button>
+                                                )
+                                            })}
+                                        </div>
 
-                                    <div className="min-w-0 min-h-[560px] rounded-3xl bg-gray-50 p-7 sm:p-9 lg:p-12">
-                                        {activeFeatureCategory && (
-                                            <>
-                                                <div className="mb-10">
-                                                    <h3 className="text-3xl font-bold tracking-tight sm:text-4xl">
-                                                        {activeFeatureCategory.label}
-                                                    </h3>
+                                        {/* ===================== RIGHT CONTENT ===================== */}
 
-                                                    <p className="mt-3 max-w-2xl text-base leading-7 text-muted sm:text-lg">
-                                                        Explore the tools available for{' '}
-                                                        {activeFeatureCategory.label.toLowerCase()}{' '}
-                                                        your inventory.
-                                                    </p>
-                                                </div>
+                                        <div className="min-w-0 border border-l-0 border-gray-200 bg-white p-6 sm:p-8 lg:min-h-[560px] lg:p-12">
+                                            {activeFeatureCategory && (
+                                                <>
+                                                    <div className="mb-10">
+                                                        <h3 className="text-3xl font-bold tracking-tight sm:text-4xl">
+                                                            {activeFeatureCategory.label}
+                                                        </h3>
 
-                                                <div className="grid grid-cols-1 gap-x-10 gap-y-9 sm:grid-cols-2">
-                                                    {activeFeatureCategory.items.map(
-                                                        (item) => (
+                                                        <p className="mt-3 max-w-2xl text-base leading-7 text-muted sm:text-lg">
+                                                            Explore the tools available for{' '}
+                                                            {activeFeatureCategory.label.toLowerCase()}{' '}
+                                                            your inventory.
+                                                        </p>
+                                                    </div>
+
+                                                    <div className="grid grid-cols-1 gap-x-10 gap-y-9 sm:grid-cols-2">
+                                                        {activeFeatureCategory.items.map((item) => (
                                                             <div
                                                                 key={item.title}
-                                                                className="border-b border-gray-200 pb-7"
+                                                                className="flex gap-4"
                                                             >
-                                                                <div className="mb-4 h-2 w-2 rounded-full bg-primary" />
+                                                                {/* Icon */}
+                                                                <div className="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary/10">
+                                                                    <TbCircleCheck
+                                                                        className="text-primary"
+                                                                        size={19}
+                                                                    />
+                                                                </div>
 
-                                                                <h4 className="text-lg font-semibold heading-text">
-                                                                    {item.title}
-                                                                </h4>
+                                                                {/* Content */}
+                                                                <div className="min-w-0">
+                                                                    <h4 className="text-lg font-semibold heading-text">
+                                                                        {item.title}
+                                                                    </h4>
 
-                                                                <p className="mt-2 text-sm leading-6 text-muted sm:text-base">
-                                                                    {item.description}
-                                                                </p>
+                                                                    <p className="mt-2 text-sm leading-6 text-muted sm:text-base">
+                                                                        {item.description}
+                                                                    </p>
+                                                                </div>
                                                             </div>
-                                                        ),
-                                                    )}
-                                                </div>
-                                            </>
-                                        )}
+                                                        ))}
+                                                    </div>
+                                                </>
+                                            )}
+                                        </div>
                                     </div>
                                 </div>
-                            </div>
                         </motion.div>
                     </Container>
                 </section>

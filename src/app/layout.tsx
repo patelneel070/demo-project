@@ -10,6 +10,7 @@ import { getLocale, getMessages } from 'next-intl/server'
 import { Inter, Poppins, JetBrains_Mono } from 'next/font/google'
 import type { ReactNode } from 'react'
 import '../assets/styles/app.css'
+import ScrollToTop from '@/components/ui/ScrollToTop'
 const inter = Inter({
     subsets: ['latin'],
     variable: '--font-inter',
@@ -67,6 +68,7 @@ export default async function RootLayout({
                         <ThemeProvider locale={locale} theme={lightTheme}>
                             <NavigationProvider navigationTree={navigationTree}>
                                 {children}
+                                <ScrollToTop />
                             </NavigationProvider>
                         </ThemeProvider>
                     </LocaleProvider>
