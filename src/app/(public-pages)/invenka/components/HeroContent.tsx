@@ -168,25 +168,6 @@ const HeroContent = ({
                         </div>
                     </motion.div>
                 </div>
-
-                {/* ===================== BOTTOM LINE ===================== */}
-
-                <motion.div
-                    initial={{
-                        opacity: 0,
-                        translateY: 20,
-                    }}
-                    animate={{
-                        opacity: 1,
-                        translateY: 0,
-                    }}
-                    transition={{
-                        duration: 0.4,
-                        delay: 1,
-                    }}
-                    className="border-t border-gray-200 py-8 sm:py-10"
-                >
-                </motion.div>
             </div>
         </section>
     )
