@@ -1,4 +1,5 @@
 import type { IconType } from 'react-icons'
+
 import {
     TbBarcode,
     TbBell,
@@ -19,6 +20,7 @@ import {
     TbHelpCircle
 } from 'react-icons/tb'
 import {LuBoxes} from 'react-icons/lu'
+
 /**
  * ALL DUMMY CONTENT FOR THE /invenka LANDING PAGE LIVES HERE.
  * Image paths point to /public/img/invenka/... (see the image list).
@@ -31,9 +33,11 @@ export const featuresPageHref = `/features`
 export const solutionsPageHref = `/solutions`
 export const industriesPageHref = `/industries`
 export const resourcesPageHref ='/resources'
+
 export type FeatureItem = {
     title: string
     slug: string
+    href: string
     description: string
     Icon: IconType
 }
@@ -43,6 +47,7 @@ export const featureItems: FeatureItem[] = [
     {
         title: 'Mobile App',
         slug: 'mobile-app',
+        href: '/mobile-app',
         description:
             'Manage stock from your phone, even offline.',
         Icon: TbDeviceMobile,
@@ -50,6 +55,7 @@ export const featureItems: FeatureItem[] = [
     {
         title: 'Alerts',
         slug: 'alerts',
+        href: `${featuresPageHref}/alerts`,
         description:
             'Get notified with low-level and expiry alerts you control.',
         Icon: TbBell,
@@ -57,6 +63,7 @@ export const featureItems: FeatureItem[] = [
     {
         title: 'Barcoding',
         slug: 'barcoding',
+        href: `${featuresPageHref}/barcoding`,
         description:
             'Scan or generate barcodes and QR codes to make counts and check-ins fast.',
         Icon: TbBarcode,
@@ -64,14 +71,17 @@ export const featureItems: FeatureItem[] = [
     {
         title: 'Inventory Prediction',
         slug: 'inventory-prediction',
+        href: `${featuresPageHref}/inventory-prediction`,
         description:
             'Forecast demand from past inventory data so you always know what will can be done next.',
         Icon: TbChartLine,
     },
 ]
+
 export type SolutionItem = {
     title: string
     slug: string
+    href: string
     description: string
     Icon: IconType
 }
@@ -81,6 +91,7 @@ export const allSolutionItems: SolutionItem[] = [
     {
         title: 'Inventory Tracking',
         slug: 'solutions/inventory-tracking',
+        href: '/solutions/inventory-tracking',
         description:
             'Track stock levels, movements and availability across your business.',
         Icon: TbPackage,
@@ -88,6 +99,7 @@ export const allSolutionItems: SolutionItem[] = [
     {
         title: 'Stock Management',
         slug: 'solutions/stock-management',
+        href: '/solutions/stock-management',
         description:
             'Keep inventory organized with accurate stock levels and adjustments.',
         Icon: LuBoxes,
@@ -95,6 +107,7 @@ export const allSolutionItems: SolutionItem[] = [
     {
         title: 'Warehouse Management',
         slug: 'solutions/warehouse-management',
+        href: '/solutions/warehouse-management',
         description:
             'Organize stock across warehouses, locations and storage areas.',
         Icon: TbBuildingWarehouse,
@@ -102,6 +115,7 @@ export const allSolutionItems: SolutionItem[] = [
     {
         title: 'Barcode & Scanning',
         slug: 'solutions/barcode-scanning',
+        href: '/solutions/barcode-scanning',
         description:
             'Speed up inventory operations with barcode scanning and item tracking.',
         Icon: TbBarcode,
@@ -109,6 +123,7 @@ export const allSolutionItems: SolutionItem[] = [
     {
         title: 'Multi-Location Inventory',
         slug: 'solutions/multi-location-inventory',
+        href: '/solutions/multi-location-inventory',
         description:
             'Manage inventory across multiple stores, warehouses and locations.',
         Icon: TbMapPin,
@@ -116,6 +131,7 @@ export const allSolutionItems: SolutionItem[] = [
     {
         title: 'Inventory Reporting',
         slug: 'solutions/inventory-reporting',
+        href: '/solutions/inventory-reporting',
         description:
             'Turn inventory data into clear reports and actionable insights.',
         Icon: TbChartBar,
@@ -123,6 +139,7 @@ export const allSolutionItems: SolutionItem[] = [
     {
         title: 'Inventory Forecasting',
         slug: 'solutions/inventory-forecasting',
+        href: '/solutions/inventory-forecasting',
         description:
             'Use inventory data to anticipate demand and plan future stock requirements.',
         Icon: TbChartLine,
@@ -130,6 +147,7 @@ export const allSolutionItems: SolutionItem[] = [
     {
         title: 'Inventory Automation',
         slug: 'solutions/inventory-automation',
+        href: '/solutions/inventory-automation',
         description:
             'Automate repetitive inventory tasks and keep your stock operations running efficiently.',
         Icon: TbBolt,
@@ -139,10 +157,12 @@ export const allSolutionItems: SolutionItem[] = [
 /* First 6 solutions — used in the navbar dropdown */
 export const solutionItems: SolutionItem[] =
     allSolutionItems.slice(0, 6)
+
 export const industriesItems = [
     {
         title: 'Automotive & Fleet',
         slug: 'industries/automotive-fleet',
+        href: '/industries/automotive-fleet',
         description:
             'Maintenance schedules, parts bins and repair stock for workshops and vehicle fleets.',
         Icon: TbCar,
@@ -150,6 +170,7 @@ export const industriesItems = [
     {
         title: 'Aviation & Aerospace',
         slug: 'industries/aviation-aerospace',
+        href: '/industries/aviation-aerospace',
         description:
             'Serialised components, traceable records and calibrated tooling for regulated operations.',
         Icon: TbPlane,
@@ -157,6 +178,7 @@ export const industriesItems = [
     {
         title: 'Electrical Contracting',
         slug: 'industries/electrical-contracting',
+        href: '/industries/electrical-contracting',
         description:
             'Cable, fittings and van stock replenished and allocated to each job site.',
         Icon: TbBolt,
@@ -164,6 +186,7 @@ export const industriesItems = [
     {
         title: 'Facilities Management',
         slug: 'industries/facilities-management',
+        href: '/industries/facilities-management',
         description:
             'Equipment registers, planned upkeep and critical spares across buildings and sites.',
         Icon: TbBuilding,
@@ -171,6 +194,7 @@ export const industriesItems = [
     {
         title: 'Interior Design & Staging',
         slug: 'industries/interior-design-staging',
+        href: '/industries/interior-design-staging',
         description:
             'Visual catalogues of furniture and décor allocated across projects and staging jobs.',
         Icon: TbSofa,
@@ -178,6 +202,7 @@ export const industriesItems = [
     {
         title: 'Real Estate & Property',
         slug: 'industries/real-estate-property',
+        href: '/industries/real-estate-property',
         description:
             'Appliances, furnishings and hardware tracked across units and tenant turnovers.',
         Icon: TbHome,
@@ -187,6 +212,7 @@ export const industriesItems = [
 export type ResourceItem = {
     title: string
     slug: string
+    href: string
     description: string
     Icon: IconType
 }
@@ -195,6 +221,7 @@ export const resourceItems: ResourceItem[] = [
     {
         title: 'Glossary',
         slug: 'glossary',
+        href: '/glossary',
         description:
             'Understand inventory terms, concepts, and essential terminology in simple language.',
         Icon: TbBook2,
@@ -202,6 +229,7 @@ export const resourceItems: ResourceItem[] = [
     {
         title: 'Blogs',
         slug: 'blogs',
+        href: '/blogs',
         description:
             'Explore insights, tips, and ideas to help you manage inventory more efficiently.',
         Icon: TbNews,
@@ -209,11 +237,13 @@ export const resourceItems: ResourceItem[] = [
     {
         title: 'Help Centre',
         slug: 'help-centre',
+        href: '/help-centre',
         description:
             'Find answers, guides, and helpful information to get the most out of Invenka.',
         Icon: TbHelpCircle,
     },
 ]
+
 /* ------------------------------ Feature rows ------------------------------- */
 
 export const featureRows = [
@@ -276,14 +306,61 @@ export const cta = {
 }
 
 export const footer = {
-    tagline: 'Straightforward inventory software for teams of every size.',
     company: 'Invenka',
+
     columns: [
-        { title: 'Industries', links: ['Construction', 'Healthcare', 'Warehousing', 'Electrical', 'Retail'] },
-        { title: 'Use Cases', links: ['Stock Management', 'Supply Tracking', 'Asset Tracking', 'Barcode Inventory'] },
-        { title: 'Company', links: ['Pricing', 'Blog', 'About Us', 'Help Center', 'Privacy Policy'] },
+        {
+            title: 'Features',
+            links: [
+                'Mobile App',
+                'Alerts',
+                'Barcoding',
+                'Inventory Prediction',
+            ],
+        },
+        {
+            title: 'Solutions',
+            links: [
+                'Inventory Tracking',
+                'Stock Management',
+                'Warehouse Management',
+                'Barcode & Scanning',
+                'Multi-Location Inventory',
+                'Inventory Reporting',
+            ],
+        },
+        {
+            title: 'Industries',
+            links: [
+                'Automotive & Fleet',
+                'Aviation & Aerospace',
+                'Electrical Contracting',
+                'Facilities Management',
+                'Interior Design & Staging',
+                'Real Estate & Property',
+            ],
+        },
+        {
+            title: 'Resources',
+            links: [
+                'Glossary',
+                'Blogs',
+                'Help Centre',
+            ],
+        },
+        {
+            title: 'Useful Links',
+            links: [
+                'Pricing',
+                'Get Started',
+                'About Us',
+                'Privacy Policy',
+                'Contact Us',
+            ],
+        },
     ],
 }
+
 export const hero = {
     title: 'Smart Inventory Management for Modern Businesses',
     highlight: ['Smart', 'Inventory', 'Management'],

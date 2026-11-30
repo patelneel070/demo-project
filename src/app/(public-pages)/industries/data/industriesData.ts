@@ -859,6 +859,6 @@ export const industriesHero = {
 export const industriesSection = {
     id: 'industries',
     tag: 'Industry index',
-    title: 'See Plans',
-    text: 'See how Invenka supports the workflows, compliance needs and asset types of your sector.',
+    title: 'Built Around Every Industry',
+    text: 'See how Invenka helps different industries manage their inventory and assets.',
 }

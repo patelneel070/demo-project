@@ -186,9 +186,6 @@ const HeroContent = ({
                     }}
                     className="border-t border-gray-200 py-8 sm:py-10"
                 >
-                    <p className="text-center text-xs font-semibold uppercase tracking-[0.18em] text-gray-500 sm:text-sm">
-                        Simplify inventory. Improve visibility. Stay in control.
-                    </p>
                 </motion.div>
             </div>
         </section>

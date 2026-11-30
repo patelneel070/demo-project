@@ -15,7 +15,7 @@ const ScrollToTop = () => {
 
             const progress =
                 documentHeight > 0
-                    ? (scrollTop / documentHeight) * 100
+                    ? (scrollTop / documentHeight) * 100 
                     : 0
 
             setScrollProgress(progress)

@@ -4,10 +4,34 @@ import AuroraBackground from './AuroraBackground'
 import { motion } from 'framer-motion'
 import { useRouter } from 'next/navigation'
 import Link from 'next/link'
-import { cta, footer } from '../data/landingData'
+import {
+    FaFacebookF,
+    FaInstagram,
+    FaYoutube,
+    FaXTwitter,
+} from 'react-icons/fa6'
+import {
+    featureItems,
+    solutionItems,
+    industriesItems,
+    resourceItems,
+    cta,
+    footer,
+} from '../data/landingData'
 
+const getFooterHref = (link: string) => {
+    const allItems = [
+        ...featureItems,
+        ...solutionItems,
+        ...industriesItems,
+        ...resourceItems,
+    ]
+
+    const item = allItems.find((item) => item.title === link)
+
+    return item?.href || '#'
+}
 const LandingFooter = () => {
-    const year = new Date().getFullYear()
     const router = useRouter()
 
     return (
@@ -74,62 +98,16 @@ const LandingFooter = () => {
                                 <ul className="flex flex-col gap-4">
                                     {column.links.map((link) => (
                                         <li key={link}>
-                                            <Link
-                                                href="#"
+                                            <Link href={getFooterHref(link)}
                                                 className="text-sm text-muted transition-colors duration-150 hover:text-primary"
-                                            >
-                                                {link}
+                                                >
+                                                    {link}
                                             </Link>
                                         </li>
                                     ))}
                                 </ul>
                             </div>
                         ))}
-
-                        {/* Extra column */}
-                        <div>
-                            <h6 className="mb-5 text-base font-bold heading-text">
-                                Get Started
-                            </h6>
-
-                            <ul className="flex flex-col gap-4">
-                                <li>
-                                    <Link
-                                        href="/pricing"
-                                        className="text-sm text-muted transition-colors duration-150 hover:text-primary"
-                                    >
-                                        Pricing
-                                    </Link>
-                                </li>
-
-                                <li>
-                                    <Link
-                                        href="/sign-up"
-                                        className="text-sm text-muted transition-colors duration-150 hover:text-primary"
-                                    >
-                                        Start Free Trial
-                                    </Link>
-                                </li>
-
-                                <li>
-                                    <Link
-                                        href="#"
-                                        className="text-sm text-muted transition-colors duration-150 hover:text-primary"
-                                    >
-                                        Help Center
-                                    </Link>
-                                </li>
-
-                                <li>
-                                    <Link
-                                        href="#"
-                                        className="text-sm text-muted transition-colors duration-150 hover:text-primary"
-                                    >
-                                        Contact Us
-                                    </Link>
-                                </li>
-                            </ul>
-                        </div>
                     </div>
                 </Container>
 
@@ -137,7 +115,7 @@ const LandingFooter = () => {
 
                 <div className="border-t border-gray-300 bg-gray-200">
                     <Container>
-                        <div className="flex flex-col gap-6 py-8 md:flex-row md:items-center md:justify-between">
+                        <div className="flex flex-col-2 gap-10 py-8 md:flex-row md:items-center md:justify-left">
                             {/* Brand / company info */}
                             <div className="flex flex-col gap-2">
                                 <Link
@@ -147,44 +125,47 @@ const LandingFooter = () => {
                                     <img
                                         src="/img/logo/invenka logo-png.png"
                                         width={140}
-                                        height={45}
+                                        height={50}
                                         alt="Invenka"
                                         className="h-auto w-[110px] sm:w-[120px]"
                                     />
                                 </Link>
-
-                                <p className="text-sm text-muted">
-                                    Straightforward inventory software for
-                                    teams of every size.
-                                </p>
                             </div>
 
                             {/* Company / policy links */}
-                            <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-muted">
-                                <Link
-                                    href="#"
-                                    className="transition-colors hover:text-primary"
-                                >
-                                    Privacy Policy
-                                </Link>
+                            <div>
+                                    <div className='font-bold '>
+                                        London, United Kingdom 
+                                    </div>
+                                    <div className='font-bold'>
+                                        @ ZOFAX
+                                    </div>
+                                    <div className='flex flex-wrap items-center gap-x-4 gap-y-2 text-[10px] text-muted'>
+                                        <Link
+                                            href="#"
+                                            className="transition-colors hover:text-primary"
+                                        >
+                                            Privacy Policy
+                                        </Link>
 
-                                <span className="text-gray-300">—</span>
+                                        <span className="text-gray-500 ">.</span>
 
-                                <Link
-                                    href="#"
-                                    className="transition-colors hover:text-primary"
-                                >
-                                    Terms of Service
-                                </Link>
+                                        <Link
+                                            href="#"
+                                            className="transition-colors hover:text-primary"
+                                        >
+                                            Terms of Service
+                                        </Link>
 
-                                <span className="text-gray-300">—</span>
+                                        <span className="text-gray-500">.</span>
 
-                                <Link
-                                    href="#"
-                                    className="transition-colors hover:text-primary"
-                                >
-                                    Cookie Policy
-                                </Link>
+                                        <Link
+                                            href="#"
+                                            className="transition-colors hover:text-primary"
+                                        >
+                                            Cookie Policy
+                                        </Link>
+                                    </div> 
                             </div>
                         </div>
                     </Container>
@@ -196,44 +177,45 @@ const LandingFooter = () => {
                     <Container>
                         <div className="flex flex-col gap-4 py-6 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
                             <p>
-                                © {year} {footer.company}. All Rights Reserved.
+                                © {footer.company}. All Rights Reserved.
                             </p>
 
                             <div className="flex flex-wrap items-center gap-5">
-                                <span>Follow Us</span>
+                            <span>Follow Us</span>
 
-                                <Link
-                                    href="#"
-                                    aria-label="Facebook"
-                                    className="transition-colors hover:text-primary"
-                                >
-                                    Facebook
-                                </Link>
+                            <Link
+                                href="#"
+                                aria-label="Facebook"
+                                className="transition-colors hover:text-primary"
+                            >
+                                <FaFacebookF size={18} />
+                            </Link>
 
-                                <Link
-                                    href="#"
-                                    aria-label="X"
-                                    className="transition-colors hover:text-primary"
-                                >
-                                    X
-                                </Link>
+                            <Link
+                                href="#"
+                                aria-label="X"
+                                className="transition-colors hover:text-primary"
+                            >
+                                <FaXTwitter size={18} />
+                            </Link>
 
-                                <Link
-                                    href="#"
-                                    aria-label="Instagram"
-                                    className="transition-colors hover:text-primary"
-                                >
-                                    Instagram
-                                </Link>
+                            <Link
+                                href="#"
+                                aria-label="Instagram"
+                                className="transition-colors hover:text-primary"
+                            >
+                                <FaInstagram size={18} />
+                            </Link>
 
-                                <Link
-                                    href="#"
-                                    aria-label="YouTube"
-                                    className="transition-colors hover:text-primary"
-                                >
-                                    YouTube
-                                </Link>
-                            </div>
+                            <Link
+                                href="#"
+                                aria-label="YouTube"
+                                className="transition-colors hover:text-primary"
+                            >
+                                <FaYoutube size={19} />
+                            </Link>
+                        </div>
+
                         </div>
                     </Container>
                 </div>
