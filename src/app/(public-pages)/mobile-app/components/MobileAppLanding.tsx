@@ -23,7 +23,7 @@ const fadeUp = {
     viewport: { once: true, amount: 0.15 },
 } as const
 
-const sectionSpacing = 'py-14 sm:py-16 md:py-20 lg:py-24'
+const sectionSpacing = 'py-8 sm:py-10 md:py-14 lg:py-16'
 
 const Tag = ({ children }: { children: ReactNode }) => (
     <p className="inline-flex items-center rounded-full bg-primary-subtle px-4 py-1.5 text-xs font-bold uppercase tracking-[0.2em] text-primary">
@@ -55,7 +55,7 @@ const MobileAppLanding = () => {
 
             {/* ===================== HERO ===================== */}
 
-            <section className="bg-gray-50 pb-14 pt-28 sm:pb-16 md:pb-20 md:pt-36 lg:pb-24">
+            <section className="bg-gray-50 pb-14 pt-18 sm:pb-8 md:pb-14 md:pt-24 lg:pb-16">
                 <Container>
                     <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
                         <motion.div

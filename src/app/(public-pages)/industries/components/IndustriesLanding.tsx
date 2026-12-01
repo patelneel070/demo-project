@@ -39,11 +39,11 @@ const IndustriesLanding = () => {
                 />
             </div>
 
-            <section id={industriesSection.id} className="bg-gray-50">
+            <section id={industriesSection.id} className="bg-gray-100">
                 <Container>
                     <motion.div
                         {...fadeUp}
-                        className="py-14 sm:py-16 md:py-20 lg:py-24"
+                        className="py-8 sm:py-10 md:py-14 lg:py-16"
                     >
                         <div className="mx-auto max-w-2xl text-center">
                             <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-primary">

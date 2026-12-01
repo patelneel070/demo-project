@@ -72,9 +72,9 @@ export const hero = {
     title: 'Every feature you need to manage inventory, effortlessly.',
     highlight: ['feature'],
     subtitle:
-        'A simple way for growing teams to keep track of supplies, parts, tools and equipment, all in one place.',
+        'A simple way for growing teams to keep track of parts, tools and equipment, all in one place.',
     primaryCta: 'Start Free Trial',
-    secondaryCta: 'See All plans',
+    secondaryCta: 'View plans',
 }
 export const featureCategories: FeatureCategory[] = [
     // =========================================================

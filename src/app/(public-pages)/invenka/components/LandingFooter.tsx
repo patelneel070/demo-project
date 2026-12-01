@@ -95,7 +95,7 @@ const LandingFooter = () => {
                                     {column.title}
                                 </h6>
 
-                                <ul className="flex flex-col gap-4">
+                                <ul className="flex flex-col gap-4 text-[14px]">
                                     {column.links.map((link) => (
                                         <li key={link}>
                                             <Link href={getFooterHref(link)}
@@ -140,7 +140,7 @@ const LandingFooter = () => {
                                     <div className='font-bold'>
                                         @ ZOFAX
                                     </div>
-                                    <div className='flex flex-wrap items-center gap-x-4 gap-y-2 text-[10px] text-muted'>
+                                    <div className='flex flex-wrap items-center gap-x-4 gap-y-2 text-[12px] text-muted'>
                                         <Link
                                             href="#"
                                             className="transition-colors hover:text-primary"
@@ -165,7 +165,61 @@ const LandingFooter = () => {
                                         >
                                             Cookie Policy
                                         </Link>
-                                    </div> 
+
+                                        <span className="text-gray-500">.</span>
+
+                                        <Link
+                                            href="#"
+                                            className="transition-colors hover:text-primary"
+                                        >
+                                            Copyright Policy
+                                        </Link>
+
+                                        <span className="text-gray-500">.</span>
+
+                                        <Link
+                                            href="#"
+                                            className="transition-colors hover:text-primary"
+                                        >
+                                            Resource Guidelines
+                                        </Link>
+
+                                        <span className="text-gray-500">.</span>
+
+                                        <Link
+                                            href="#"
+                                            className="transition-colors hover:text-primary"
+                                        >
+                                            GDPR information
+                                        </Link>
+
+                                        <span className="text-gray-500">.</span>
+
+                                        <Link
+                                            href="#"
+                                            className="transition-colors hover:text-primary"
+                                        >
+                                            Cancelation Policy
+                                        </Link>
+
+                                        <span className="text-gray-500">.</span>
+
+                                        <Link
+                                            href="#"
+                                            className="transition-colors hover:text-primary"
+                                        >
+                                            Refund Policy
+                                        </Link>
+
+                                        <span className="text-gray-500">.</span>
+
+                                        <Link
+                                            href="#"
+                                            className="transition-colors hover:text-primary"
+                                        >
+                                            Cookies Preferences
+                                        </Link>
+                                    </div>
                             </div>
                         </div>
                     </Container>

@@ -838,7 +838,7 @@ export const industriesHero = {
     subtitle:
         'From workshops and job sites to clinics and campuses, Invenka adapts to the way your industry tracks, stores and moves stock.',
     primaryCta: 'Start Free Trial',
-    secondaryCta: 'See Plans',
+    secondaryCta: 'View Plans',
     imageLight: '/img/industries/hero.png',
     imageAlt: 'Illustration of people working in different industries',
     benefits: [

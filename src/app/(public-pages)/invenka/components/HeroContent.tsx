@@ -44,11 +44,12 @@ const HeroContent = ({
 
     return (
         <section
-            className="w-full bg-gray-100 font-[var(--font-poppins)]"
+            className="w-full bg-gray-50 font-[var(--font-poppins)]"
         >
+            
             <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
-                <div className="grid min-h-[calc(100vh-80px)] items-center gap-8 py-14 sm:py-16 lg:grid-cols-2 lg:gap-10 lg:py-16 xl:gap-14">
-
+                <div className="grid items-center gap-8 py-8 sm:py-10 lg:grid-cols-2 lg:gap-10 lg:py-22 xl:gap-14">
+                    
                     {/* ===================== LEFT CONTENT ===================== */}
 
                     <div className="flex flex-col items-start text-left">

@@ -40,7 +40,7 @@ const SolutionsLanding = () => {
 
             {/* ===================== HERO ===================== */}
 
-            <section className="bg-gray-50 pb-14 pt-28 sm:pb-16 md:pb-20 md:pt-32 lg:pb-24 lg:pt-36">
+            <section className="bg-gray-50 pb-14 pt-28 sm:pb-10 md:pb-20 md:pt-16 lg:pb-22 lg:pt-26">
                 <Container>
                     <motion.div
                         className="grid items-center gap-8 lg:grid-cols-2 lg:gap-12 xl:gap-14"
@@ -109,7 +109,7 @@ const SolutionsLanding = () => {
                 <Container>
                     <motion.div
                         {...fadeUp}
-                        className="py-14 sm:py-16 md:py-20 lg:py-24"
+                        className="py-8 sm:py-10 md:py-14 lg:py-16"
                     >
                         <div className="mx-auto max-w-2xl text-center">
                             <h2 className="text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl">

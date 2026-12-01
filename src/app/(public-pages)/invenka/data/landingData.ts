@@ -227,9 +227,9 @@ export const resourceItems: ResourceItem[] = [
         Icon: TbBook2,
     },
     {
-        title: 'Blogs',
-        slug: 'blogs',
-        href: '/blogs',
+        title: 'Blog',
+        slug: 'blog',
+        href: '/blog',
         description:
             'Explore insights, tips, and ideas to help you manage inventory more efficiently.',
         Icon: TbNews,
@@ -344,7 +344,7 @@ export const footer = {
             title: 'Resources',
             links: [
                 'Glossary',
-                'Blogs',
+                'Blog',
                 'Help Centre',
             ],
         },
@@ -367,7 +367,7 @@ export const hero = {
     subtitle:
         'Invenka helps businesses track stock, manage products, monitor inventory, and make better decisions from one powerful platform.',
     primaryCta: 'Start Free Trial',
-    secondaryCta: 'Explore Features',
+    secondaryCta: 'View Plans',
     imageLight: '/img/invenka/hero/hero-light.png',
     imageAlt: 'Invenka inventory management dashboard',
     benefits: [

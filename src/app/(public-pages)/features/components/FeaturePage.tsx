@@ -27,10 +27,10 @@ const FeaturesPage = () => {
             {/* ===================== HERO ===================== */}
 
             <div className="relative overflow-hidden">
-                <section className="relative z-10 pb-12 pt-24 sm:pt-28 md:pb-16 md:pt-36">
+                <section className="relative z-10 pb-12 pt-24 sm:pt-16 md:pb-16 md:pt-24">
                     <Container>
                         <motion.div
-                            className="mx-auto max-w-3xl text-center"
+                            className="mx-auto max-w-6xl text-center"
                             initial={{
                                 opacity: 0,
                                 y: 24,
@@ -45,7 +45,7 @@ const FeaturesPage = () => {
                         >
                             <h1 className="text-3xl font-bold sm:text-4xl md:text-5xl lg:text-6xl">
                                 <TextGenerateEffect
-                                    wordClassName="text-4xl md:text-5xl lg:text-6xl font-bold max-w-4xl mx-auto text-center mt-6 relative z-10"
+                                    wordClassName="text-4xl md:text-5xl lg:text-6xl font-bold max-w-5xl mx-auto text-center mt-6 relative z-10"
                                     words={hero.title}
                                     wordsCallbackClass={({ word }) =>
                                         hero.highlight.includes(word) ? 'text-primary' : ''
@@ -134,7 +134,7 @@ const FeaturesPage = () => {
                                         once: true,
                                         amount: 0.15,
                                     }}
-                                    className="py-14 sm:py-16 md:py-20 lg:py-24"
+                                    className="py-8 sm:py-10 md:py-14 lg:py-16"
                                 >
                                     {/* ===================== INTRO ===================== */}
 

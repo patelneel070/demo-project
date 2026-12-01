@@ -16,18 +16,18 @@ const PointList = ({ children }: { children: ReactNode }) => {
 }
 
 const cardClass =
-    'rounded-3xl py-12 lg:py-24 overflow-hidden mb-10'
+    'rounded-3xl py-8 lg:py-20 overflow-hidden'
 
 const OtherFeatures = () => {
     const router = useRouter()
 
     return (
-        <div id="features" className="relative z-20 py-10 md:py-20">
+        <div id="features" className="relative z-20">
             {featureRows.map((row, index) => (
                 <div
                     key={row.title}
                     className={
-                        index % 2 === 0
+                        index % 2 === 1
                             ? 'bg-gray-50'
                             : 'bg-gray-100'
                     }
@@ -49,8 +49,8 @@ const OtherFeatures = () => {
                                 <div
                                     className={
                                         index % 2 === 1
-                                            ? 'lg:order-2 px-10 lg:px-0'
-                                            : 'px-10 lg:px-0'
+                                            ? 'lg:order-2 '
+                                            : ''
                                     }
                                 >
                                     <h3 className="text-3xl md:text-4xl">
@@ -115,7 +115,7 @@ const OtherFeatures = () => {
                     }}
                     viewport={{ once: true }}
                 >
-                    <div className="grid lg:grid-cols-2 gap-8 lg:gap-4">
+                    <div className="grid lg:grid-cols-2 gap-8 lg:gap-4 ">
                         <div>
                             <h3 className="text-3xl md:text-4xl">
                                 {mobileSection.title}
@@ -136,7 +136,7 @@ const OtherFeatures = () => {
                             </div>
                         </div>
 
-                        <div className="relative flex justify-center">
+                        <div className="relative flex justify-center ">
                             <motion.div
                                 className="p-2 border border-gray-600 bg-gray-200 rounded-[40px] max-w-[300px] lg:absolute lg:top-[-50px]"
                                 whileHover={{ y: -20 }}

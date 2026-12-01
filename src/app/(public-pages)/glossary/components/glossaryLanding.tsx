@@ -14,39 +14,37 @@ const GlossaryLanding = () => {
             <NavigationBar />
 
             {/* Hero */}
-            <section className="bg-gray-50 py-4 text-center lg:py-24">
+            <section className="bg-gray-50 text-center ">
                 <LandingContainer>
-                    <div className="flex min-h-[460px] flex-col items-center justify-center sm:py-20">
+                    <div className="flex flex-col items-center justify-center pt-14 pb-3 sm:pt-16 sm:pb-4 md:pt-20 md:pb-5 lg:pt-24 lg:pb-6">
                         <div className="flex flex-col items-center">
-                            <p className="mb-4 text-sm font-semibold uppercase tracking-wide text-primary">
-                                Invenka Glossary
-                            </p>
-
-                            <h1 className="heading-text max-w-2xl text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
+                            <h1 className="heading-text max-w-6xl text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
                                 Inventory terms,
                                 <span className="text-primary">
                                     {' '}made simple.
                                 </span>
                             </h1>
 
-                            <p className="text-muted mt-6 max-w-xl text-base leading-7 sm:text-lg">
+                            <p className="text-muted mt-6 max-w-6xl text-base leading-7 sm:text-lg">
                                 Understand the most common inventory management
                                 terms with simple explanations that are easy to
                                 understand and use.
                             </p>
+
+                            <div className="flex flex-wrap justify-center pt-10 gap-3">
+                                {glossaryLetters.map((letter) => (
+                                    <a
+                                        key={letter}
+                                        href={`#letter-${letter}`}
+                                        className="flex h-10 w-10 items-center justify-center rounded-xl border border-gray-300 bg-white text-sm font-semibold heading-text transition-colors hover:border-primary hover:bg-primary hover:text-white"
+                                    >
+                                        {letter}
+                                    </a>
+                                ))}
+                            </div>
                         </div>
                     </div>
-                    <div className="flex flex-wrap justify-center gap-3">
-                        {glossaryLetters.map((letter) => (
-                            <a
-                                key={letter}
-                                href={`#letter-${letter}`}
-                                className="flex h-10 w-10 items-center justify-center rounded-xl border border-gray-300 bg-white text-sm font-semibold heading-text transition-colors hover:border-primary hover:bg-primary hover:text-white"
-                            >
-                                {letter}
-                            </a>
-                        ))}
-                    </div>
+                    
                 </LandingContainer>
             </section>
 
@@ -63,7 +61,7 @@ const GlossaryLanding = () => {
                         className={index % 2 === 0 ? 'bg-gray-50' : 'bg-white'}
                     >
                         <LandingContainer>
-                            <div className="py-14 sm:py-16 lg:py-20">
+                            <div className="pt-10 sm:pt-12 md:pt-16 lg:pt-18">
                                 {/* Letter heading */}
                                 <div className="flex items-center gap-5">
                                     <div className="flex h-15 w-15 shrink-0 items-center justify-center rounded-xl bg-primary text-xl font-bold text-white">

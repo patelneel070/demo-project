@@ -11,7 +11,6 @@ const Landing = () => {
     return (
         <main className="px-4 lg:px-0 text-base bg-gray-50">
             <NavigationBar />
-
             <div className="relative">
                 <HeroContent
                     title={hero.title}
