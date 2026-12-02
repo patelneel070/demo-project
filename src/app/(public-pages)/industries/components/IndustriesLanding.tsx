@@ -25,7 +25,6 @@ const IndustriesLanding = () => {
     return (
         <main className="overflow-x-clip bg-gray-50 text-base">
             <NavigationBar />
-
             <div className="relative">
                 <HeroContent
                     title={industriesHero.title}
@@ -36,9 +35,9 @@ const IndustriesLanding = () => {
                     imageLight={industriesHero.imageLight}
                     imageAlt={industriesHero.imageAlt}
                     benefits={industriesHero.benefits}
+                    items={industriesHero.items}
                 />
             </div>
-
             <section id={industriesSection.id} className="bg-gray-100">
                 <Container>
                     <motion.div

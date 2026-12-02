@@ -67,12 +67,13 @@ const IndustryDetail = ({ slug }: { slug: string }) => {
                     imageLight={industry.imageLight}
                     imageAlt={industry.imageAlt}
                     benefits={industry.benefits}
+                    items={industry.items}
                 />
             </div>
 
             {/* ===================== CHALLENGES ===================== */}
 
-            <section className="bg-gray-50">
+            <section className="bg-gray-100">
                 <Container>
                     <motion.div {...fadeUp} className={sectionSpacing}>
                         <SectionHeading
@@ -103,7 +104,7 @@ const IndustryDetail = ({ slug }: { slug: string }) => {
 
             {/* ===================== HOW INVENKA HELPS ===================== */}
 
-            <section className="bg-gray-100">
+            <section className="bg-gray-50">
                 <Container>
                     <motion.div {...fadeUp} className={sectionSpacing}>
                         <SectionHeading
@@ -140,7 +141,7 @@ const IndustryDetail = ({ slug }: { slug: string }) => {
 
             {/* ===================== WHAT YOU CAN TRACK ===================== */}
 
-            <section className="bg-gray-50">
+            <section className="bg-gray-100">
                 <Container>
                     <motion.div {...fadeUp} className={sectionSpacing}>
                         <SectionHeading

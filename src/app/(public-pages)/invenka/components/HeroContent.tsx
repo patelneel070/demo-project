@@ -5,7 +5,7 @@ import { motion } from 'framer-motion'
 import TextGenerateEffect from './TextGenerateEffect'
 import Image from 'next/image'
 import { useRouter } from 'next/navigation'
-
+import Breadcrumb from '@/components/invenka/shared/Breadcrumb'
 type HeroContentProps = {
     title: string
     highlight: string[]
@@ -19,6 +19,7 @@ type HeroContentProps = {
         text: string
     }[]
     onSecondaryClick?: () => void
+    items:{ label: string; href?: string }[]
 }
 
 const HeroContent = ({
@@ -31,6 +32,7 @@ const HeroContent = ({
     imageAlt,
     benefits,
     onSecondaryClick,
+    items,
 }: HeroContentProps) => {
     const router = useRouter()
 
@@ -47,8 +49,14 @@ const HeroContent = ({
             className="w-full bg-gray-50 font-[var(--font-poppins)]"
         >
             
-            <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
-                <div className="grid items-center gap-8 py-8 sm:py-10 lg:grid-cols-2 lg:gap-10 lg:py-22 xl:gap-14">
+            <div className="mx-auto w-full max-w-7xl px-4 sm:px-2 lg:px-6">
+                 <div className="pt-20">
+                    <Breadcrumb
+                        items={items}
+                    />
+                 </div>
+
+                <div className="grid items-center gap-8 pb-8 pt-2 sm:pb-10 sm:pt-3 lg:grid-cols-2 lg:gap-10 lg:pb-22 lg:pt-6 xl:gap-14">
                     
                     {/* ===================== LEFT CONTENT ===================== */}
 

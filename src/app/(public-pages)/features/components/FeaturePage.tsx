@@ -11,6 +11,7 @@ import { featureCategories } from '../data/featuresPageData'
 import Button from '@/components/ui/Button'
 import { useRouter } from 'next/navigation'
 import TextGenerateEffect from '../../invenka/components/TextGenerateEffect'
+import Breadcrumb from '@/components/invenka/shared/Breadcrumb'
 const focusRingClass =
     'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary'
 
@@ -27,8 +28,11 @@ const FeaturesPage = () => {
             {/* ===================== HERO ===================== */}
 
             <div className="relative overflow-hidden">
-                <section className="relative z-10 pb-12 pt-24 sm:pt-16 md:pb-16 md:pt-24">
+                <section className="relative z-10 pb-12 pt-21 sm:pt-11 md:pb-16 md:pt-19">
                     <Container>
+                        <div className="pb-4 sm:pb-6 md:pb-8 lg:pb-10">
+                            <Breadcrumb items={hero.items} />
+                        </div>
                         <motion.div
                             className="mx-auto max-w-6xl text-center"
                             initial={{

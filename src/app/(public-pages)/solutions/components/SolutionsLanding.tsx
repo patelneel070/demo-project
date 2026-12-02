@@ -13,6 +13,7 @@ import {
     solutionsHero,
     solutionsSection,
 } from '../data/solutionsPageData'
+import Breadcrumb from '@/components/invenka/shared/Breadcrumb'
 
 // Same fade-up used on the other public pages
 const fadeUp = {
@@ -40,8 +41,11 @@ const SolutionsLanding = () => {
 
             {/* ===================== HERO ===================== */}
 
-            <section className="bg-gray-50 pb-14 pt-28 sm:pb-10 md:pb-20 md:pt-16 lg:pb-22 lg:pt-26">
+            <section className="mx-auto bg-gray-50 pb-14 pt-8 sm:pb-10 md:pb-20 md:pt-18 lg:pb-22 lg:pt-20">
                 <Container>
+                    <div className="">
+                        <Breadcrumb items={solutionsHero.items} />
+                    </div>
                     <motion.div
                         className="grid items-center gap-8 lg:grid-cols-2 lg:gap-12 xl:gap-14"
                         initial={{ opacity: 0, y: 24 }}
@@ -49,11 +53,7 @@ const SolutionsLanding = () => {
                         transition={{ duration: 0.3 }}
                     >
                         {/* HERO TEXT - LEFT */}
-                        <div className="max-w-2xl text-center lg:text-left">
-                            <p className="inline-flex items-center rounded-full bg-primary-subtle px-4 py-1.5 text-xs font-bold uppercase tracking-[0.2em] text-primary">
-                                {solutionsHero.tag}
-                            </p>
-
+                        <div className="max-w-2xl text-center lg:text-left pt-6">
                             <h1 className="mt-5 text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl lg:text-6xl">
                                 {solutionsHero.titleStart}{' '}
                                 <span className="text-primary">

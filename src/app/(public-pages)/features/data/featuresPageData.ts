@@ -75,6 +75,10 @@ export const hero = {
         'A simple way for growing teams to keep track of parts, tools and equipment, all in one place.',
     primaryCta: 'Start Free Trial',
     secondaryCta: 'View plans',
+    items: [
+        { label: 'Home', href: '/invenka' },
+        { label: 'See All Features', href: '/#' },
+    ],
 }
 export const featureCategories: FeatureCategory[] = [
     // =========================================================

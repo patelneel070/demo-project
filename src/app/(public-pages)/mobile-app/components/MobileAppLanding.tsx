@@ -14,6 +14,7 @@ import {
     mobileHighlights,
     mobileFeatureTabs
 } from '../data/mobileAppData'
+import Breadcrumb from '@/components/invenka/shared/Breadcrumb'
 
 // Same fade-up used by the Features and Invenka pages (no hover effects)
 const fadeUp = {
@@ -57,6 +58,9 @@ const MobileAppLanding = () => {
 
             <section className="bg-gray-50 pb-14 pt-18 sm:pb-8 md:pb-14 md:pt-24 lg:pb-16">
                 <Container>
+                    <div>
+                        <Breadcrumb items={mobileHero.items} />
+                    </div>
                     <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
                         <motion.div
                             className="text-center lg:text-left"

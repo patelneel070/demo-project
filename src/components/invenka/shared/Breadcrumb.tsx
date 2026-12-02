@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { TbChevronRight, TbHome } from 'react-icons/tb'
+import { TbChevronRight} from 'react-icons/tb'
 
 type BreadcrumbItem = {
     label: string
@@ -16,7 +16,7 @@ const Breadcrumb = ({ items }: BreadcrumbProps) => {
     return (
         <nav
             aria-label="Breadcrumb"
-            className="flex items-center text-sm font-medium"
+            className="flex items-center text-[16px] font-medium"
         >
             {items.map((item, index) => {
                 const isLast = index === items.length - 1
@@ -34,9 +34,6 @@ const Breadcrumb = ({ items }: BreadcrumbProps) => {
                                 href={item.href}
                                 className="text-gray-500 transition-colors hover:text-[#2a7f7a]"
                             >
-                                {index === 0 && (
-                                    <TbHome className="mr-1 inline-block h-4 w-4" />
-                                )}
                                 {item.label}
                             </Link>
                         ) : (

@@ -384,4 +384,7 @@ export const hero = {
             text: 'Get clear inventory insights to make faster and smarter business decisions.',
         },
     ],
+    items: [
+        { label: 'Home', href: '/#' },
+    ]
 }

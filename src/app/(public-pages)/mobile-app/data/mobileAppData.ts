@@ -31,6 +31,11 @@ export const mobileHero = {
     secondaryCta: 'See app features',
     image: mobileSection.image,
     imageAlt: mobileSection.imageAlt,
+    items: [
+        { label: 'Home', href: '/invenka' },
+        { label: 'Features', href: '/features' },
+        { label: 'Mobile App', href: '/#' },
+    ],
 }
 
 /* -------------------------------- Highlights ------------------------------- */

@@ -7,6 +7,7 @@ import {
     glossaryTerms,
     glossaryLetters,
 } from '../data/glossaryData'
+import Breadcrumb from '@/components/invenka/shared/Breadcrumb'
 
 const GlossaryLanding = () => {
     return (
@@ -16,8 +17,17 @@ const GlossaryLanding = () => {
             {/* Hero */}
             <section className="bg-gray-50 text-center ">
                 <LandingContainer>
-                    <div className="flex flex-col items-center justify-center pt-14 pb-3 sm:pt-16 sm:pb-4 md:pt-20 md:pb-5 lg:pt-24 lg:pb-6">
-                        <div className="flex flex-col items-center">
+                    <div className="flex flex-col pt-10 pb-3 sm:pt-12 sm:pb-4 md:pt-18 md:pb-5 lg:pt-20 lg:pb-6">
+                        <div className="pb-4 sm:pb-6 md:pb-8 lg:pb-10">
+                            <Breadcrumb
+                                items={[
+                                    { label: 'Home', href: '/invenka' },
+                                    { label: 'Resources', href: '/#' },
+                                    { label: 'Glossary', href: '/#' },
+                                ]}
+                            />
+                        </div>
+                        <div className="flex flex-col items-center justify-center">
                             <h1 className="heading-text max-w-6xl text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
                                 Inventory terms,
                                 <span className="text-primary">
@@ -25,7 +35,7 @@ const GlossaryLanding = () => {
                                 </span>
                             </h1>
 
-                            <p className="text-muted mt-6 max-w-6xl text-base leading-7 sm:text-lg">
+                            <p className="text-muted justify-center mt-6 max-w-6xl text-base leading-7 sm:text-lg">
                                 Understand the most common inventory management
                                 terms with simple explanations that are easy to
                                 understand and use.

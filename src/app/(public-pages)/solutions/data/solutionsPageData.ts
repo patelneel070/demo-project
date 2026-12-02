@@ -27,6 +27,10 @@ export const solutionsHero = {
     secondaryCta: 'View solutions',
     image: '/img/solutions/solutions-hero.png',
     imageAlt: 'Illustration of a warehouse with inventory and a mobile device',
+    items: [
+        { label: 'Home', href: '/invenka' },
+        { label: 'See All Solutions', href: '/#' },
+    ],
 }
 
 export const solutionsSection = {

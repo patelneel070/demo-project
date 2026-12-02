@@ -46,6 +46,7 @@ export type Industry = {
     imageAlt: string
     /** Six things this industry typically tracks */
     tracks: string[]
+    items: { label: string; href?: string }[]
 }
 const industryList: Industry[] = [
     {
@@ -93,6 +94,11 @@ const industryList: Industry[] = [
             'Workshop tools',
             'Service vehicle stock',
             'Maintenance records',
+        ],
+        items: [
+            { label: 'Home', href: '/invenka' },
+            { label: 'Industries', href: '/industries' },
+            { label: 'Automotive & Fleet', href: '/#' },
         ],
     },
 
@@ -142,6 +148,11 @@ const industryList: Industry[] = [
             'Ground support equipment',
             'Certification documents',
         ],
+        items: [
+            { label: 'Home', href: '/invenka' },
+            { label: 'Industries', href: '/industries' },
+            { label: 'Aviation & Aerospace', href: '/#' },
+        ],
     },
 
     {
@@ -189,6 +200,11 @@ const industryList: Industry[] = [
             'Hand and power tools',
             'Van replenishment kits',
             'Job-site materials',
+        ],
+        items: [
+            { label: 'Home', href: '/invenka' },
+            { label: 'Industries', href: '/industries' },
+            { label: 'Electrical Contracting', href: '/#' },
         ],
     },
 
@@ -238,6 +254,11 @@ const industryList: Industry[] = [
             'Keys and access cards',
             'Furniture and fixtures',
         ],
+        items: [
+            { label: 'Home', href: '/invenka' },
+            { label: 'Industries', href: '/industries' },
+            { label: 'Facilities Management', href: '/#' },
+        ],
     },
 
     {
@@ -285,6 +306,11 @@ const industryList: Industry[] = [
             'Artwork and accessories',
             'Material samples',
             'Staging kits',
+        ],
+        items: [
+            { label: 'Home', href: '/invenka' },
+            { label: 'Industries', href: '/industries' },
+            { label: 'Interior Design & Staging', href: '/#' },
         ],
     },
 
@@ -334,6 +360,11 @@ const industryList: Industry[] = [
             'Maintenance supplies',
             'Fixtures and fittings',
         ],
+        items: [
+            { label: 'Home', href: '/invenka' },
+            { label: 'Industries', href: '/industries' },
+            { label: 'Real Estate & Property', href: '/#' },
+        ],
     },
 
     {
@@ -381,6 +412,11 @@ const industryList: Industry[] = [
             'Incoming shipments',
             'Returns',
             'Supplier orders',
+        ],
+        items: [
+            { label: 'Home', href: '/invenka' },
+            { label: 'Industries', href: '/industries' },
+            { label: 'Retail & Omnichannel', href: '/#' },
         ],
     },
 
@@ -430,6 +466,11 @@ const industryList: Industry[] = [
             'Finished goods',
             'Packaging',
         ],
+        items: [
+            { label: 'Home', href: '/invenka' },
+            { label: 'Industries', href: '/industries' },
+            { label: 'Manufacturing & Assembly', href: '/#' },
+        ],
     },
 
     {
@@ -477,6 +518,11 @@ const industryList: Industry[] = [
             'Kitchen equipment',
             'Cleaning and disposables',
             'Linen and tableware',
+        ],
+        items: [
+            { label: 'Home', href: '/invenka' },
+            { label: 'Industries', href: '/industries' },
+            { label: 'Food & Hospitality', href: '/#' },
         ],
     },
 
@@ -526,6 +572,11 @@ const industryList: Industry[] = [
             'Sports equipment',
             'Library materials',
         ],
+        items: [
+            { label: 'Home', href: '/invenka' },
+            { label: 'Industries', href: '/industries' },
+            { label: 'Education & Campuses', href: '/#' },
+        ],
     },
 
     {
@@ -573,6 +624,11 @@ const industryList: Industry[] = [
             'IT assets',
             'Emergency supplies',
             'Office inventory',
+        ],
+        items: [
+            { label: 'Home', href: '/invenka' },
+            { label: 'Industries', href: '/industries' },
+            { label: 'Government & Municipal', href: '/#' },
         ],
     },
 
@@ -622,6 +678,11 @@ const industryList: Industry[] = [
             'Merchandise',
             'Costumes and props',
         ],
+        items: [
+            { label: 'Home', href: '/invenka' },
+            { label: 'Industries', href: '/industries' },
+            { label: 'Events & Production', href: '/#' },
+        ],
     },
 
     {
@@ -669,6 +730,11 @@ const industryList: Industry[] = [
             'Jewellery and objects',
             'Provenance documents',
             'Condition reports',
+        ],
+        items: [
+            { label: 'Home', href: '/invenka' },
+            { label: 'Industries', href: '/industries' },
+            { label: 'Antiques & Fine Art', href: '/#' },
         ],
     },
 
@@ -718,6 +784,11 @@ const industryList: Industry[] = [
             'Shelter equipment',
             'Outgoing shipments',
         ],
+        items: [
+            { label: 'Home', href: '/invenka' },
+            { label: 'Industries', href: '/industries' },
+            { label: 'Non-Profit & Relief', href: '/#' },
+        ],
     },
 
     {
@@ -765,6 +836,11 @@ const industryList: Industry[] = [
             'Impression materials',
             'Instruments',
             'Disposables',
+        ],
+        items: [
+            { label: 'Home', href: '/invenka' },
+            { label: 'Industries', href: '/industries' },
+            { label: 'Dental & Orthodontic', href: '/#' },
         ],
     },
 
@@ -814,6 +890,11 @@ const industryList: Industry[] = [
             'Filters and controls',
             'Technician van stock',
         ],
+        items: [
+            { label: 'Home', href: '/invenka' },
+            { label: 'Industries', href: '/industries' },
+            { label: 'Plumbing & HVAC', href: '/#' },
+        ],
     },
 ]
 
@@ -855,6 +936,10 @@ export const industriesHero = {
             text: 'Intuitive design means your team can start using it straight away.',
         },
     ],
+    items: [
+        { label: 'Home', href: '/invenka' },
+        { label: 'See All Industries', href: '/#' },
+    ]
 }
 export const industriesSection = {
     id: 'industries',
