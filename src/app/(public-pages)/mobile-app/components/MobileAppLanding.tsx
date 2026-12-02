@@ -26,11 +26,6 @@ const fadeUp = {
 
 const sectionSpacing = 'py-8 sm:py-10 md:py-14 lg:py-16'
 
-const Tag = ({ children }: { children: ReactNode }) => (
-    <p className="inline-flex items-center rounded-full bg-primary-subtle px-4 py-1.5 text-xs font-bold uppercase tracking-[0.2em] text-primary">
-        {children}
-    </p>
-)
 
 const PointItem = ({ children }: { children: ReactNode }) => (
     <li className="flex items-start gap-3">
@@ -68,7 +63,6 @@ const MobileAppLanding = () => {
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.3 }}
                         >
-                            <Tag>{mobileHero.tag}</Tag>
 
                             <h1 className="mt-5 text-4xl font-bold sm:text-5xl lg:text-6xl">
                                 {mobileHero.titleStart}{' '}
@@ -138,7 +132,6 @@ const MobileAppLanding = () => {
                     <Container>
                         <motion.div {...fadeUp} className={sectionSpacing}>
                             <div className="mx-auto max-w-4xl text-center">
-                                <Tag>{mobileHighlights.tag}</Tag>
 
                                 <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl">
                                     {mobileHighlights.title}

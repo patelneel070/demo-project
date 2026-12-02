@@ -9,16 +9,16 @@ type BreadcrumbItem = {
 }
 
 type BreadcrumbProps = {
-    items: BreadcrumbItem[]
+    items?: BreadcrumbItem[]
 }
 
 const Breadcrumb = ({ items }: BreadcrumbProps) => {
     return (
         <nav
             aria-label="Breadcrumb"
-            className="flex items-center text-[16px] font-medium"
+            className="flex items-center text-[12px] font-medium"
         >
-            {items.map((item, index) => {
+            {items?.map((item, index) => {
                 const isLast = index === items.length - 1
 
                 return (

@@ -19,7 +19,7 @@ type HeroContentProps = {
         text: string
     }[]
     onSecondaryClick?: () => void
-    items:{ label: string; href?: string }[]
+    items?:{ label: string; href?: string }[]
 }
 
 const HeroContent = ({

@@ -21,7 +21,6 @@ const Landing = () => {
                     imageLight={hero.imageLight}
                     imageAlt={hero.imageAlt}
                     benefits={hero.benefits}
-                    items={hero.items}
                 />
             </div>
 

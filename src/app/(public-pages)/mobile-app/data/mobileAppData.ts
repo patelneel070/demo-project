@@ -23,7 +23,6 @@ import {
 /* ----------------------------------- Hero ---------------------------------- */
 
 export const mobileHero = {
-    tag: 'Mobile App',
     titleStart: 'Manage your inventory from',
     titleHighlight: 'anywhere.',
     text: mobileSection.text,
@@ -105,7 +104,6 @@ const highlightCards: MobileHighlight[] = [
 
 export const mobileHighlights = {
     id: 'app-features',
-    tag: 'App features',
     title: 'Everything you need, right in your pocket',
     text: 'Count, check and update stock wherever the work happens, with or without a connection.',
     cards: highlightCards,

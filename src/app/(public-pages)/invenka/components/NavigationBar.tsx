@@ -660,53 +660,19 @@ const Navigation = () => {
                         {/* =============================== RESOURCES DROPDOWN ============================= */}
 
                         {/* Resources dropdown */}
-                        <div
-                            id="resources-mega-menu"
-                            ref={resourcePanelRef}
-                            className={classNames(
-                                'absolute left-1/2 top-full w-full max-w-[900px] -translate-x-1/2 rounded-b-2xl bg-white p-5 shadow-xl transition-all duration-200',
-                                isResourcesOpen
-                                    ? 'visible translate-y-0 opacity-100'
-                                    : 'invisible -translate-y-2 opacity-0',
-                            )}
-                        >
-                            <div className="grid grid-cols-3 gap-4">
-                                {resourceItems.map(
-                                    ({ title, slug, description, Icon }) => (
-                                        <Link
-                                            key={slug}
-                                            href={`/${slug}`}
-                                            onClick={closeDropdown}
-                                            className="group rounded-xl border border-gray-200 p-5 transition duration-200 hover:border-primary/30 hover:bg-gray-50"
-                                        >
-                                            <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10">
-                                                <Icon
-                                                    size={22}
-                                                    className="text-primary"
-                                                />
-                                            </div>
-
-                                            <h3 className="mb-2 text-base font-semibold heading-text">
-                                                {title}
-                                            </h3>
-
-                                            <p className="text-sm leading-6 text-gray-500">
-                                                {description}
-                                            </p>
-
-                                            <div className="mt-4 text-sm font-semibold text-primary opacity-0 transition-opacity duration-200 group-hover:opacity-100">
-                                                Explore →
-                                            </div>
-                                        </Link>
-                                    ),
-                                )}
-                            </div>
-                        </div>
-                                            </Container>
-                                        </div>
-                                    </div>
-                                </>
-                            )
-                        }
+                        <MegaDropdown
+                                id="resources-mega-menu"
+                                ariaLabel="Resources"
+                                isOpen={isResourcesOpen}
+                                items={resourceItems}
+                                onClose={closeDropdown}
+                                panelRef={resourcePanelRef}
+                            />
+                    </Container>
+                </div>
+            </div>
+        </>
+    )
+}
 
 export default Navigation

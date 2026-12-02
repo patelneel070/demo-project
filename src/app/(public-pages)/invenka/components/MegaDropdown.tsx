@@ -17,12 +17,12 @@ type MegaDropdownProps = {
     ariaLabel: string
     isOpen: boolean
     items: MegaDropdownItem[]
-    image: string
-    imageAlt: string
-    heading: string
-    description: string
-    seeAllText: string
-    seeAllHref: string
+    image?: string
+    imageAlt?: string
+    heading?: string
+    description?: string
+    seeAllText?: string
+    seeAllHref?: string
     onClose: () => void
     panelRef: React.RefObject<HTMLDivElement | null>
 }
@@ -55,11 +55,11 @@ const MegaDropdown = ({
                     : 'invisible -translate-y-2 opacity-0',
             )}
         >
-            <div className="grid max-h-[calc(100vh-4.5rem)] grid-cols-1 lg:grid-cols-3">
+            <div className={classNames('grid max-h-[calc(100vh-4.5rem)] grid-cols-1',image ? 'lg:grid-cols-3' : 'lg:grid-cols-1',)}>
 
                 {/* ===================== LEFT ===================== */}
 
-                <div className="min-w-0  p-5 lg:col-span-2 lg:max-h-[calc(100vh-4.5rem)] lg:p-7">
+                <div className={classNames('min-w-0 p-5 lg:max-h-[calc(100vh-4.5rem)] lg:p-7',image && 'lg:col-span-2',)}>
                     <ul className="grid grid-cols-2 gap-1.5 xl:grid-cols-3">
                         {items.map(
                             ({
@@ -72,13 +72,10 @@ const MegaDropdown = ({
                                     <Link
                                         href={`/${slug}`}
                                         onClick={onClose}
-                                        className="flex h-full flex-col gap-3 rounded-2xl p-4 transition duration-200 hover:bg-gray-100"
+                                         className="group flex h-full flex-col gap-3 rounded-2xl p-4 transition duration-200 hover:bg-gray-100"
                                     >
-                                        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-primary-subtle text-primary">
-                                            <Icon
-                                                size={22}
-                                                aria-hidden="true"
-                                            />
+                                       <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-primary-subtle text-primary transition-colors duration-200 group-hover:bg-primary group-hover:text-white">
+                                            <Icon size={22} aria-hidden="true" />
                                         </span>
 
                                         <span>
@@ -99,6 +96,7 @@ const MegaDropdown = ({
 
                 {/* ===================== RIGHT ===================== */}
 
+                {image && (
                 <div className="min-w-0 self-start border-l border-gray-200 p-6 lg:p-7">
 
                     {/* Image */}
@@ -122,7 +120,7 @@ const MegaDropdown = ({
 
                     {/* See All */}
                     <Link
-                        href={seeAllHref}
+                        href={seeAllHref!}
                         onClick={onClose}
                         className="mt-4 inline-flex items-center gap-1 font-semibold text-primary transition-opacity hover:opacity-80"
                     >
@@ -134,6 +132,7 @@ const MegaDropdown = ({
                         />
                     </Link>
                 </div>
+                )}
             </div>
         </div>
     )

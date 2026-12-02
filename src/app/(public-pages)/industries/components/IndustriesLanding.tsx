@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion'
 import Link from 'next/link'
-import { TbArrowRight, TbLayoutGrid } from 'react-icons/tb'
+import { TbArrowRight, } from 'react-icons/tb'
 import Container from '../../invenka/components/LandingContainer'
 import NavigationBar from '../../invenka/components/NavigationBar'
 import LandingFooter from '../../invenka/components/LandingFooter'
@@ -45,12 +45,7 @@ const IndustriesLanding = () => {
                         className="py-8 sm:py-10 md:py-14 lg:py-16"
                     >
                         <div className="mx-auto max-w-2xl text-center">
-                            <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-primary">
-                                <TbLayoutGrid aria-hidden="true" />
-                                {industriesSection.tag}
-                            </p>
-
-                            <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl">
+                            <h2 className="text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl">
                                 {industriesSection.title}
                             </h2>
 
@@ -64,7 +59,7 @@ const IndustriesLanding = () => {
                             className="mt-10 grid grid-cols-1 gap-4 sm:mt-12 sm:grid-cols-2 lg:grid-cols-3 lg:gap-5"
                         >
                             {industries.map(
-                                ({ slug, name, tag, Icon, summary }) => (
+                                ({ slug, name, Icon, summary }) => (
                                     <li key={slug} className="flex">
                                         <article className="relative flex w-full flex-col overflow-hidden rounded-2xl border border-gray-200 bg-gray-50 p-5">
                                             <div className="flex items-start justify-between gap-3">
@@ -74,9 +69,6 @@ const IndustriesLanding = () => {
                                                 >
                                                     <Icon className="h-5 w-5" />
                                                 </div>
-                                                <span className="pt-1 text-right text-[11px] font-semibold uppercase tracking-[0.15em] text-gray-400">
-                                                    {tag}
-                                                </span>
                                             </div>
 
                                             <h3 className="mt-5 text-lg font-semibold heading-text">

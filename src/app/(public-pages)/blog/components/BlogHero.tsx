@@ -1,16 +1,20 @@
 'use client'
 
+import Breadcrumb from '@/components/invenka/shared/Breadcrumb'
 import Container from '../../invenka/components/LandingContainer'
 
 const BlogHero = () => {
     return (
-        <section className="bg-gray-50 pt-28 pb-12">
+        <section className="bg-gray-50 pt-20 pb-12">
             <Container>
-                <div className="mx-auto max-w-3xl text-center">
-                    <span className="text-sm font-semibold uppercase tracking-[0.15em] text-[#2a7f7a]">
-                        Invenka Blog
-                    </span>
-
+                 <Breadcrumb
+                        items={[
+                            { label: 'Home', href: '/invenka' },
+                            { label: 'Resources', href: '/#' },
+                            { label: 'Blog', href: '/#' },
+                        ]}
+                    />
+                <div className="mx-auto max-w-8xl text-center">
                     <h1 className="mt-4 text-4xl font-semibold tracking-tight text-gray-900 sm:text-5xl lg:text-6xl">
                         Practical ideas for better inventory management.
                     </h1>

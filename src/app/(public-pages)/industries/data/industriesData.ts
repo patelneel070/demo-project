@@ -29,8 +29,6 @@ type TitledText = { title: string; text: string }
 export type Industry = {
     slug: IndustrySlug
     name: string
-    /** Short label shown at the top-right of the card */
-    tag: string
     Icon: IconType
     /** Card description */
     summary: string
@@ -52,7 +50,7 @@ const industryList: Industry[] = [
     {
         slug: 'automotive-fleet',
         name: 'Automotive & Fleet',
-        tag: 'Fleet & Parts',
+
         Icon: TbCar,
         summary:
             'Maintenance schedules, parts bins and repair stock for workshops and vehicle fleets.',
@@ -105,7 +103,6 @@ const industryList: Industry[] = [
     {
         slug: 'aviation-aerospace',
         name: 'Aviation & Aerospace',
-        tag: 'Compliance',
         Icon: TbPlane,
         summary:
             'Serialised components, traceable records and calibrated tooling for regulated operations.',
@@ -158,7 +155,6 @@ const industryList: Industry[] = [
     {
         slug: 'electrical-contracting',
         name: 'Electrical Contracting',
-        tag: 'Job-site Kits',
         Icon: TbBolt,
         summary:
             'Cable, fittings and van stock replenished and allocated to each job site.',
@@ -211,7 +207,6 @@ const industryList: Industry[] = [
     {
         slug: 'facilities-management',
         name: 'Facilities Management',
-        tag: 'Campus Operations',
         Icon: TbBuilding,
         summary:
             'Equipment registers, planned upkeep and critical spares across buildings and sites.',
@@ -264,7 +259,6 @@ const industryList: Industry[] = [
     {
         slug: 'interior-design-staging',
         name: 'Interior Design & Staging',
-        tag: 'Showroom',
         Icon: TbSofa,
         summary:
             'Visual catalogues of furniture and décor allocated across projects and staging jobs.',
@@ -317,7 +311,6 @@ const industryList: Industry[] = [
     {
         slug: 'real-estate-property',
         name: 'Real Estate & Property',
-        tag: 'Turnover',
         Icon: TbHome,
         summary:
             'Appliances, furnishings and hardware tracked across units and tenant turnovers.',
@@ -370,7 +363,6 @@ const industryList: Industry[] = [
     {
         slug: 'retail-omnichannel',
         name: 'Retail & Omnichannel',
-        tag: 'Multi-store',
         Icon: TbBuildingStore,
         summary:
             'Synced stock levels, variants and reordering across stores and online channels.',
@@ -423,7 +415,6 @@ const industryList: Industry[] = [
     {
         slug: 'manufacturing-assembly',
         name: 'Manufacturing & Assembly',
-        tag: 'Assembly',
         Icon: TbBuildingFactory2,
         summary:
             'Bills of materials, work-in-progress and raw materials across production stages.',
@@ -476,7 +467,6 @@ const industryList: Industry[] = [
     {
         slug: 'food-hospitality',
         name: 'Food & Hospitality',
-        tag: 'Expiry Control',
         Icon: TbToolsKitchen2,
         summary:
             'Perishable stock, kitchen equipment and beverages managed first-in, first-out.',
@@ -529,7 +519,6 @@ const industryList: Industry[] = [
     {
         slug: 'education-campuses',
         name: 'Education & Campuses',
-        tag: 'Academic',
         Icon: TbSchool,
         summary:
             'Lab equipment, technology loans and campus assets for staff and students.',
@@ -582,7 +571,6 @@ const industryList: Industry[] = [
     {
         slug: 'government-municipal',
         name: 'Government & Municipal',
-        tag: 'Audit Ready',
         Icon: TbBuildingBank,
         summary:
             'Public works supplies and assets with clear custody records and audit trails.',
@@ -635,7 +623,6 @@ const industryList: Industry[] = [
     {
         slug: 'events-production',
         name: 'Events & Production',
-        tag: 'Touring',
         Icon: TbMicrophone2,
         summary:
             'Audio, visual and staging equipment tracked through packing, touring and return.',
@@ -688,7 +675,6 @@ const industryList: Industry[] = [
     {
         slug: 'antiques-fine-art',
         name: 'Antiques & Fine Art',
-        tag: 'Provenance',
         Icon: TbPalette,
         summary:
             'Detailed records, images and provenance for one-of-a-kind pieces and collections.',
@@ -741,7 +727,6 @@ const industryList: Industry[] = [
     {
         slug: 'non-profit-relief',
         name: 'Non-Profit & Relief',
-        tag: 'Relief',
         Icon: TbHeartHandshake,
         summary:
             'Donated goods, emergency supplies and shipments organised for fast, accountable distribution.',
@@ -794,7 +779,6 @@ const industryList: Industry[] = [
     {
         slug: 'dental-orthodontic',
         name: 'Dental & Orthodontic',
-        tag: 'Clinical',
         Icon: TbDental,
         summary:
             'Implants, sterile supplies and consumables tracked by lot and expiry date.',
@@ -847,7 +831,6 @@ const industryList: Industry[] = [
     {
         slug: 'plumbing-hvac',
         name: 'Plumbing & HVAC',
-        tag: 'Service Fleet',
         Icon: TbTool,
         summary:
             'Compressors, valves, pipe and van stock for service technicians in the field.',
@@ -938,12 +921,11 @@ export const industriesHero = {
     ],
     items: [
         { label: 'Home', href: '/invenka' },
-        { label: 'See All Industries', href: '/#' },
+        { label: 'Industries', href: '/#' },
     ]
 }
 export const industriesSection = {
     id: 'industries',
-    tag: 'Industry index',
     title: 'Built Around Every Industry',
     text: 'See how Invenka helps different industries manage their inventory and assets.',
 }
