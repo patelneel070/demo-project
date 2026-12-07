@@ -1,4 +1,4 @@
-import { blogPosts, type BlogPost } from './BlogData'
+import { type BlogPost } from './BlogData'
 
 export type ArticleSection = {
     heading: string
@@ -53,7 +53,7 @@ export const articles: ArticleData[] = [
         category: 'Inventory Management',
         excerpt:
             'Why continuous cycle counting creates more accurate inventory than relying on a single annual physical audit.',
-        image: '/img/blog/cycle-counting.jpg',
+        image: '/img/blog/cycle-counting.png',
         date: 'November 28, 2026',
         readTime: '8 min read',
 
@@ -160,6 +160,316 @@ export const articles: ArticleData[] = [
             '#ERPIntegrations',
         ],
     },
+
+    {
+        slug: 'enterprise-barcode-scanners-field',
+        title: 'Why Enterprise Barcode Scanners Fail in the Field (And What to Use Instead)',
+        category: 'Barcode Tech',
+        excerpt: 'How modern teams can simplify barcode scanning and improve everyday inventory workflows.',
+        image: '/img/blog/barcode-scanners.png',
+        date: '14 Oct 2024',
+        readTime: '6 min read',
+        documentId: 'DOC-241',
+        author: 'Alex Rivera',
+        authorInitials: 'AR',
+
+        lead: 'Barcode scanning should make inventory operations easier, but traditional scanning hardware can sometimes introduce unnecessary complexity.',
+        introduction: 'Many businesses rely on dedicated barcode scanners to manage inventory. However, smartphones and modern inventory applications provide another option for teams that want a more accessible scanning workflow.',
+
+        keyTakeaway: 'Choose scanning equipment according to your operational requirements and employee workflows.',
+        sections: [
+            {
+                heading: 'Why traditional scanners can be challenging',
+                paragraphs: [
+                    'Dedicated scanners can involve additional hardware costs, maintenance, charging, and employee training.',
+                    'For smaller teams, managing separate scanning devices may create unnecessary complexity.'
+                ]
+            },
+            {
+                heading: 'The role of smartphone scanning',
+                paragraphs: [
+                    'Smartphones can scan many common barcode formats and connect employees directly to inventory records.',
+                    'The best choice depends on scanning frequency, operating conditions, and device compatibility.'
+                ]
+            }
+        ],
+        factors: [
+            {
+                title: 'Hardware Cost',
+                description: 'Consider purchase, maintenance, and replacement expenses.'
+            },
+            {
+                title: 'Employee Experience',
+                description: 'Choose a scanning process that employees can use easily.'
+            }
+        ],
+        quote: 'The best scanning solution is the one your team can use consistently.',
+        quoteAuthor: 'Alex Rivera',
+        chartTitle: 'Comparing Scanning Approaches',
+        chartDescription: 'Evaluate dedicated scanners and smartphone scanning according to your workflow.',
+        chartDelta: 'Choose based on practical requirements.',
+        checklistTitle: 'Scanner Selection Checklist',
+        checklist: [
+            {
+                title: 'Review scanning requirements',
+                description: 'Identify where and how frequently scanning takes place.'
+            },
+            {
+                title: 'Test barcode compatibility',
+                description: 'Check that your devices can read your existing labels.'
+            }
+        ],
+        conclusion: 'A suitable scanning solution should simplify inventory work rather than add unnecessary steps.',
+        tags: ['Barcode Scanning', 'Mobile Inventory']
+    },
+
+    {
+        slug: 'year-end-asset-reconciliation',
+        title: 'Your Year-End Asset Reconciliation & Field Glow Guide',
+        category: 'Asset Tracking',
+        excerpt: 'A practical guide to preparing asset records and verifying business equipment.',
+        image: '/img/blog/year-end-assets.png', 
+        date: '02 Nov 2024',
+        readTime: '7 min read',
+        documentId: 'DOC-243',
+        author: 'Clara Bennett',
+        authorInitials: 'CB',
+
+        lead: 'A year-end asset review helps businesses understand what they own and where their equipment is located.',
+        introduction: 'Assets frequently move between employees, departments, and locations. Without regular updates, asset records can become outdated and difficult to rely on.',
+
+        keyTakeaway: 'Compare your asset records with physical equipment and update verified discrepancies.',
+        sections: [
+            {
+                heading: 'Why asset records become outdated',
+                paragraphs: [
+                    'Equipment moves between employees and locations throughout the year.',
+                    'When transfers are not recorded, businesses can lose visibility into asset ownership and location.'
+                ]
+            },
+            {
+                heading: 'Preparing for reconciliation',
+                paragraphs: [
+                    'Collect your existing asset records and organize them into practical categories.',
+                    'Verify each asset physically and compare its details with the recorded information.'
+                ]
+            }
+        ],
+        factors: [
+            {
+                title: 'Asset Identification',
+                description: 'Use unique identifiers to distinguish individual assets.'
+            },
+            {
+                title: 'Current Location',
+                description: 'Keep the location of each asset accurate.'
+            }
+        ],
+        quote: 'An asset register is only useful when its information stays up to date.',
+        quoteAuthor: 'Clara Bennett',
+        chartTitle: 'Asset Reconciliation Process',
+        chartDescription: 'Review records, verify equipment, and resolve discrepancies.',
+        chartDelta: 'Maintain reliable asset information.',
+        checklistTitle: 'Year-End Review Checklist',
+        checklist: [
+            {
+                title: 'Collect asset records',
+                description: 'Bring together your existing equipment records.'
+            },
+            {
+                title: 'Verify physical assets',
+                description: 'Confirm the location and condition of each asset.'
+            }
+        ],
+        conclusion: 'A structured reconciliation process helps businesses maintain more reliable asset records.',
+        tags: ['Asset Tracking', 'Reconciliation']
+    },
+
+    {
+        slug: 'paper-pick-lists-high-throughput',
+        title: 'The Hidden Cost of Paper Pick Lists in High-Throughput Hubs',
+        category: 'Warehouse Ops',
+        excerpt: 'Discover how digital workflows can improve warehouse picking processes.',
+        image: '/img/blog/paper-pick-lists.png',
+        date: '18 Nov 2024',
+        readTime: '9 min read',
+        documentId: 'DOC-244',
+        author: 'Marcus Kross',
+        authorInitials: 'MK',
+
+        lead: 'Paper pick lists may seem simple, but they can create challenges as warehouse operations grow.',
+        introduction: 'Picking requires employees to identify the right products, quantities, and storage locations. Paper-based processes can become difficult to manage when inventory and order volumes increase.',
+
+        keyTakeaway: 'Organized inventory records and digital workflows can simplify picking activities.',
+        sections: [
+            {
+                heading: 'Challenges with paper pick lists',
+                paragraphs: [
+                    'Printed lists can become outdated when inventory quantities or locations change.',
+                    'Handwritten updates may also introduce errors when information is transferred into another system.'
+                ]
+            },
+            {
+                heading: 'Moving toward digital picking',
+                paragraphs: [
+                    'Digital workflows make inventory information easier to access during picking.',
+                    'Barcode scanning can help employees identify the correct products before recording movements.'
+                ]
+            }
+        ],
+        factors: [
+            {
+                title: 'Item Identification',
+                description: 'Use clear product names and unique identifiers.'
+            },
+            {
+                title: 'Storage Locations',
+                description: 'Maintain consistent location information.'
+            }
+        ],
+        quote: 'A good picking process makes the right item easy to identify and locate.',
+        quoteAuthor: 'Marcus Kross',
+        chartTitle: 'Paper vs Digital Picking',
+        chartDescription: 'Compare the workflows based on your warehouse requirements.',
+        chartDelta: 'Improve picking visibility.',
+        checklistTitle: 'Picking Workflow Checklist',
+        checklist: [
+            {
+                title: 'Standardize product names',
+                description: 'Use consistent names and identifiers.'
+            },
+            {
+                title: 'Organize storage locations',
+                description: 'Make locations easy for employees to understand.'
+            }
+        ],
+        conclusion: 'A well-organized picking process helps warehouse teams reduce confusion and maintain consistent inventory records.',
+        tags: ['Warehouse Ops', 'Picking']
+    },
+
+    {
+        slug: 'qr-codes-vs-gs1-128',
+        title: 'QR Codes vs. GS1-128: Demystifying Barcode Standards for Facilities',
+        category: 'Barcode Tech',
+        excerpt: 'Understand the differences between QR codes and GS1-128 barcodes.',
+        image: '/img/blog/qr-codes.png',
+        date: '29 Nov 2024',
+        readTime: '15 min read',
+        documentId: 'DOC-245',
+        author: 'Devin Leung',
+        authorInitials: 'DL',
+
+        lead: 'Different barcode formats serve different purposes. Understanding their capabilities helps businesses choose the right identification method.',
+        introduction: 'QR codes and GS1-128 are used in different inventory and supply-chain applications. Both help connect physical products with information, but their structure and intended uses differ.',
+
+        keyTakeaway: 'Select barcode formats based on your data requirements and compatibility needs.',
+        sections: [
+            {
+                heading: 'Understanding QR codes',
+                paragraphs: [
+                    'QR codes are two-dimensional barcodes that can store information such as text and URLs.',
+                    'They can be scanned using many modern smartphone cameras.'
+                ]
+            },
+            {
+                heading: 'Understanding GS1-128',
+                paragraphs: [
+                    'GS1-128 supports structured data using GS1 application identifiers.',
+                    'It is commonly used in logistics and supply-chain identification.'
+                ]
+            }
+        ],
+        factors: [
+            {
+                title: 'Data Requirements',
+                description: 'Determine what information your barcode needs to represent.'
+            },
+            {
+                title: 'Compatibility',
+                description: 'Check the scanning equipment and software used by your team.'
+            }
+        ],
+        quote: 'Choose a barcode according to the information your workflow needs.',
+        quoteAuthor: 'Devin Leung',
+        chartTitle: 'QR Codes vs GS1-128',
+        chartDescription: 'Compare their structure and practical applications.',
+        chartDelta: 'Choose the appropriate identification format.',
+        checklistTitle: 'Barcode Selection Checklist',
+        checklist: [
+            {
+                title: 'Define identification needs',
+                description: 'Decide which products or assets need labels.'
+            },
+            {
+                title: 'Check scanning compatibility',
+                description: 'Test the format with your existing devices.'
+            }
+        ],
+        conclusion: 'Understanding barcode standards makes it easier to build a consistent identification process.',
+        tags: ['QR Codes', 'GS1-128']
+    },
+
+    {
+        slug: 'zero-friction-tool-tracking',
+        title: 'Zero-Friction Tool Tracking: Keeping Work Crews Accountable Across Sites',
+        category: 'Asset Tracking',
+        excerpt: 'Learn how to maintain tool accountability across teams and work locations.',
+        image: '/img/blog/tool-tracking.png',
+        date: '08 Dec 2024',
+        readTime: '8 min read',
+        documentId: 'DOC-246',
+        author: 'Sara Thorne',
+        authorInitials: 'ST',
+
+        lead: 'Tools move between employees and jobsites every day. Maintaining clear records helps teams understand where equipment is located.',
+        introduction: 'Businesses that manage shared tools often face difficulties tracking assignments, returns, and equipment locations. A consistent tracking process can make these activities easier.',
+
+        keyTakeaway: 'Track tool identification, current location, and employee responsibility.',
+        sections: [
+            {
+                heading: 'Why tool tracking matters',
+                paragraphs: [
+                    'Shared equipment can move between employees and locations without a consistent handover record.',
+                    'This makes it harder to locate tools and understand who is responsible for them.'
+                ]
+            },
+            {
+                heading: 'Creating a simple tracking process',
+                paragraphs: [
+                    'Give every tool a unique identifier and maintain a record of its current location.',
+                    'Record assignments and returns so employees can understand which equipment is available.'
+                ]
+            }
+        ],
+        factors: [
+            {
+                title: 'Unique Identification',
+                description: 'Assign a distinct identifier to every tool.'
+            },
+            {
+                title: 'Employee Responsibility',
+                description: 'Record who currently has the equipment.'
+            }
+        ],
+        quote: 'Good tool tracking makes equipment easier to locate and manage.',
+        quoteAuthor: 'Sara Thorne',
+        chartTitle: 'Tool Tracking Lifecycle',
+        chartDescription: 'Follow equipment from assignment through return and verification.',
+        chartDelta: 'Improve equipment visibility.',
+        checklistTitle: 'Tool Tracking Checklist',
+        checklist: [
+            {
+                title: 'Create a tool inventory',
+                description: 'Record all equipment managed by your team.'
+            },
+            {
+                title: 'Record assignments',
+                description: 'Track who has each tool and where it is being used.'
+            }
+        ],
+        conclusion: 'A simple tool tracking process helps teams maintain accountability and improve equipment visibility.',
+        tags: ['Tool Tracking', 'Asset Management']
+    }
 ]
 
 export const getArticleBySlug = (
@@ -173,35 +483,38 @@ export const getArticleBySlug = (
  * can still use the same ordering and article cards as the blog listing.
  */
 
+
 export const getPreviousArticle = (
     slug: string,
 ): BlogPost | undefined => {
-    const index = blogPosts.findIndex((post) => post.slug === slug)
+    const index = articles.findIndex(
+        (article) => article.slug === slug,
+    )
 
-    if (index <= 0) {
-        return undefined
-    }
+    if (index <= 0) return undefined
 
-    return blogPosts[index - 1]
+    return articles[index - 1]
 }
 
 export const getNextArticle = (
     slug: string,
 ): BlogPost | undefined => {
-    const index = blogPosts.findIndex((post) => post.slug === slug)
+    const index = articles.findIndex(
+        (article) => article.slug === slug,
+    )
 
-    if (index === -1 || index >= blogPosts.length - 1) {
+    if (index === -1 || index >= articles.length - 1) {
         return undefined
     }
 
-    return blogPosts[index + 1]
+    return articles[index + 1]
 }
 
 export const getRecommendedArticles = (
     slug: string,
     limit = 3,
 ): BlogPost[] => {
-    return blogPosts
-        .filter((post) => post.slug !== slug)
+    return articles
+        .filter((article) => article.slug !== slug)
         .slice(0, limit)
 }

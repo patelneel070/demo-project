@@ -48,7 +48,7 @@ const BlogCard = ({ post }: BlogCardProps) => {
                 {/* Meta */}
                 <div className="mt-5 flex items-center justify-between border-t border-gray-100 pt-4 text-xs text-gray-500 dark:border-gray-800 dark:text-gray-500">
                     <span>{post.date}</span>
-                    <span>{post.readTime}</span>
+
                 </div>
 
                 {/* Read article */}

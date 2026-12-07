@@ -1,6 +1,6 @@
 import Container from './LandingContainer'
 import Button from '@/components/ui/Button'
-import AuroraBackground from './AuroraBackground'
+// import AuroraBackground from './AuroraBackground'
 import { motion } from 'framer-motion'
 import { useRouter } from 'next/navigation'
 import Link from 'next/link'
@@ -38,23 +38,15 @@ const LandingFooter = () => {
         <div id="footer" className="relative z-20 w-full">
             {/* ===================== CTA ===================== */}
 
-            <div className="w-full py-10 md:py-20">
-                <AuroraBackground
+            <div className="w-full pt-10 md:pt-20">
+                {/* <AuroraBackground
                     className="w-full"
                     auroraClassName="w-full"
-                >
-                    <Container>
+                > */}
                         <motion.div
-                            initial={{ opacity: 0.0, y: 40 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            transition={{
-                                delay: 0.3,
-                                duration: 0.3,
-                                ease: 'easeInOut',
-                            }}
-                            className="relative flex flex-col items-center justify-center gap-4 px-8 py-20 text-center"
+                            className="relative flex flex-col items-center justify-center gap-4 py-20 text-center bg-[#328680] text-white  "
                         >
-                            <h2 className="text-3xl md:text-5xl">
+                            <h2 className="text-3xl md:text-5xl text-white ">
                                 {cta.title}
                             </h2>
 
@@ -64,7 +56,6 @@ const LandingFooter = () => {
 
                             <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
                                 <Button
-                                    variant="solid"
                                     onClick={() => router.push('/#')}
                                 >
                                     Start Free Trial
@@ -77,8 +68,7 @@ const LandingFooter = () => {
                                 </Button>
                             </div>
                         </motion.div>
-                    </Container>
-                </AuroraBackground>
+                {/* </AuroraBackground> */}
             </div>
 
             {/* ===================== FOOTER ===================== */}
