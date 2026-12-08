@@ -56,7 +56,7 @@ const BlogCard = ({ post }: BlogCardProps) => {
                     href={`/blog/${post.slug}`}
                     className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#2a7f7a] transition-all duration-200 hover:gap-3"
                 >
-                    Read article
+                    Read Blog  
                     <span aria-hidden="true">→</span>
                 </Link>
             </div>

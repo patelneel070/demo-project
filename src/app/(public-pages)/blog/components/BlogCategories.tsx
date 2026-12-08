@@ -37,7 +37,7 @@ const BlogCategories = ({
                     }}
                     className={buttonClass(activeCategory === 'All')}
                 >
-                    All Articles
+                    All Blogs
                 </button>
 
                 {/* Inventory Topics */}

@@ -282,11 +282,6 @@ export const blogCategories = [
     'Warehouse Operations',
     'Warehouse Management',
     'Warehouse Ops',
-    'Asset Management',
-    'Asset Tracking',
-    'Tool Tracking',
-    'Multi-Location Inventory',
-    'Order Management',
 ]
 
 export const blogIndustries = [

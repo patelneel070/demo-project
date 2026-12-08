@@ -146,7 +146,7 @@ const BlogArticle = ({
                                 href={`/blog/${previousArticle.slug}`}
                                 className="text-sm text-gray-500 hover:text-[#2a7f7a]"
                             >
-                                ← Previous Article
+                                ← Previous Blog
 
                                 <p className="mt-2 font-medium text-gray-900">
                                     {previousArticle.title}
@@ -161,7 +161,7 @@ const BlogArticle = ({
                                 href={`/blog/${nextArticle.slug}`}
                                 className="text-sm text-gray-500 hover:text-[#2a7f7a]"
                             >
-                                Next Article →
+                                Next Blog →
 
                                 <p className="mt-2 font-medium text-gray-900">
                                     {nextArticle.title}
@@ -178,7 +178,7 @@ const BlogArticle = ({
                 <section className="mx-auto max-w-5xl border-t border-gray-200 px-5 pt-10 sm:px-8">
 
                     <h2 className="font-[var(--font-poppins)] text-xl font-semibold text-gray-950">
-                        More Articles
+                        More Blogs
                     </h2>
 
                     <ul className="mt-5 space-y-3">
@@ -198,7 +198,7 @@ const BlogArticle = ({
                         href="/blog"
                         className="mt-8 inline-block text-sm font-semibold text-[#2a7f7a] hover:underline"
                     >
-                        View All Blog Articles →
+                        View All Blogs →
                     </Link>
 
                 </section>

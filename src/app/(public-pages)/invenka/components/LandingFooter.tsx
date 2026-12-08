@@ -29,8 +29,17 @@ const getFooterHref = (link: string) => {
 
     const item = allItems.find((item) => item.title === link)
 
-    return item?.href || '#'
+    const usefulLinks: Record<string, string> = {
+        Pricing: '/plans',
+        'Get Started': '/sign-up',
+        'About Us': '/about',
+        'Privacy Policy': '/privacy-policy',
+        'Contact Us': '/contact-us',
+    }
+
+    return item?.href || usefulLinks[link] || '/'
 }
+ 
 const LandingFooter = () => {
     const router = useRouter()
 
